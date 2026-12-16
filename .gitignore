@@ -2,15 +2,6 @@
 # Pandoc + WeasyPrint Workflow Gitignore
 # ====================================================================
 
-# --- Build Outputs ---
-# Ignore the generated intermediary HTML and the final production PDFs
-*.html
-*.pdf
-
-# Exception: If you have static source HTML files you *want* to track,
-# uncomment the next line to only ignore the specific build targets:
-# !source_file.html
-
 # --- WeasyPrint & System Logs ---
 # Ignore compilation logs, font caches, or temporary execution dumps
 *.log

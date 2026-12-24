@@ -23,4 +23,17 @@ user-guide/
 
 ## Build
 
-Run `./build.sh` to generate PDF and HTML
+Run `./build.sh` to generate PDF and HTML (or `./build.sh --book` to also generate a printable booklet PDF).
+
+## Automated Builds & Downloads
+
+Pushing edits under `emonpi/` or `hybrid/` to `main` triggers the [Build User Guides](.github/workflows/build-guides.yml) GitHub Actions workflow, which builds compressed standard and booklet PDFs for both guides and publishes them to:
+
+- **GitHub Pages:** https://openenergymonitor.github.io/userguide/
+  - emonPi3 Standard PDF: https://openenergymonitor.github.io/userguide/emonpi/emonpi3-quickstart.pdf
+  - emonPi3 Booklet PDF: https://openenergymonitor.github.io/userguide/emonpi/emonpi3-quickstart-book.pdf
+  - Hybrid Standard PDF: https://openenergymonitor.github.io/userguide/hybrid/hybrid.pdf
+  - Hybrid Booklet PDF: https://openenergymonitor.github.io/userguide/hybrid/hybrid-book.pdf
+- **Rolling `latest` GitHub Release:** https://github.com/openenergymonitor/userguide/releases/latest
+- **Workflow Artifacts:** attached to every push and pull request build run in the Actions tab.
+

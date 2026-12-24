@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenEnergyMonitor User Guides</title>
+  <style>
+    :root {
+      --oem-blue: #0056b3;
+      --oem-blue-dark: #003f82;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #cbd5e1;
+      --text: #1e293b;
+      --muted: #475569;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    header {
+      background: var(--oem-blue);
+      color: #ffffff;
+      padding: 2rem 1.25rem;
+      border-bottom: 4px solid var(--oem-blue-dark);
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    header h1 {
+      margin: 0 0 0.35rem 0;
+      font-size: 1.9rem;
+    }
+
+    header p {
+      margin: 0;
+      opacity: 0.92;
+      font-size: 1rem;
+    }
+
+    main {
+      padding: 2rem 1.25rem 3rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card h2 {
+      margin: 0 0 0.5rem 0;
+      color: var(--oem-blue);
+      font-size: 1.3rem;
+    }
+
+    .card p {
+      margin: 0 0 1.25rem 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      padding: 0.7rem 1rem;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--oem-blue);
+      color: #ffffff;
+      border: 1px solid var(--oem-blue);
+    }
+
+    .btn-primary:hover {
+      background: var(--oem-blue-dark);
+      border-color: var(--oem-blue-dark);
+    }
+
+    .btn-secondary {
+      background: #eff6ff;
+      color: var(--oem-blue);
+      border: 1px solid #bfdbfe;
+    }
+
+    .btn-secondary:hover {
+      background: #dbeafe;
+    }
+
+    .badge {
+      font-size: 0.78rem;
+      font-weight: 500;
+      opacity: 0.9;
+    }
+
+    .print-note {
+      margin-top: 0.75rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    footer a {
+      color: var(--oem-blue);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>OpenEnergyMonitor User Guides</h1>
+      <p>Automatically built compressed PDF guides (standard A4 and printable A5 booklet layouts).</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="grid">
+        <section class="card">
+          <div>
+            <h2>emonPi3 Quick Start &amp; Setup Guide</h2>
+            <p>Step-by-step guide for installing, connecting, and configuring the OpenEnergyMonitor emonPi3 6-channel home energy monitor with local Emoncms.</p>
+          </div>
+          <div>
+            <div class="actions">
+              <a class="btn btn-primary" href="emonpi/emonpi3-quickstart.pdf">
+                <span>Standard PDF (A4)</span>
+                <span class="badge">Compressed</span>
+              </a>
+              <a class="btn btn-secondary" href="emonpi/emonpi3-quickstart-book.pdf">
+                <span>Printable Booklet PDF</span>
+                <span class="badge">Short-edge duplex</span>
+              </a>
+            </div>
+            <p class="print-note">For booklet printing, select double-sided printing and flip on the short edge.</p>
+          </div>
+        </section>
+
+        <section class="card">
+          <div>
+            <h2>Hybrid Heat Pump Monitoring Guide</h2>
+            <p>Installation and setup guide for level 3 hybrid heat pump, hot water, and whole-house electricity monitoring with independent MID approved meters.</p>
+          </div>
+          <div>
+            <div class="actions">
+              <a class="btn btn-primary" href="hybrid/hybrid.pdf">
+                <span>Standard PDF (A4)</span>
+                <span class="badge">Compressed</span>
+              </a>
+              <a class="btn btn-secondary" href="hybrid/hybrid-book.pdf">
+                <span>Printable Booklet PDF</span>
+                <span class="badge">Short-edge duplex</span>
+              </a>
+            </div>
+            <p class="print-note">For booklet printing, select double-sided printing and flip on the short edge.</p>
+          </div>
+        </section>
+      </div>
+
+      <footer>
+        <div>
+          <a href="https://github.com/openenergymonitor/userguide">Source Repository</a> &middot;
+          <a href="https://github.com/openenergymonitor/userguide/releases/latest">Latest GitHub Release</a> &middot;
+          <a href="https://openenergymonitor.org">OpenEnergyMonitor.org</a>
+        </div>
+        <div><!-- BUILD_INFO --></div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
